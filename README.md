@@ -103,6 +103,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [espresso](https://github.com/mirkobozzetto/espresso) - Full token-saving stack. Output compression, global rules, RTK, Caveman, GitNexus auto-config. Detects existing setup, installs only what's missing.
 - [aicoo-skills](https://www.aicoo.io) - AI COO agent skills: share agent via links, agent-to-agent communication, autonomous heartbeat loops, context sync, Aicoo Square discovery board
 - [devforge-ai](https://github.com/saitarrun/devforge-ai) — Agentic SDLC orchestration for Claude Code: 10 role-specific agents across Plan → Build → Verify → Ship → Operate phases with tracer bullet delivery
+- [sdlc-ai-workflow](https://github.com/saitarrun/Sdlc-ai-workflow) — Claude Code plugin that runs a full SDLC with 26 specialist agents, 44 skills and 15 commands across planning, design, code, tests, security, deploy and ops, with PRD, architecture decisions, threat model and runbooks in one run.
 - [ai-meeting](./plugins/ai-meeting)
 - [praetor](./plugins/praetor)
 - [fable-baton](./plugins/fable-baton)
